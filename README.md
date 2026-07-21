@@ -37,4 +37,4 @@ signup.js
 
 ## 👨‍💻 Author
 
-Numaan Rashid
+Numan Rashid
